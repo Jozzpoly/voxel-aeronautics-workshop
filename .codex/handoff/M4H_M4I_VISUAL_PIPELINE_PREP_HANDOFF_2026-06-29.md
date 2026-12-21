@@ -139,7 +139,7 @@ Full suite only after the focused runner is green:
 If global Python is missing, use the bundled Python directly:
 
 ```powershell
-C:\Users\Pioter\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe tools\run_visual_asset_checks.py --include-release-gates
+& "$env:USERPROFILE\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe" tools\run_visual_asset_checks.py --include-release-gates
 ```
 
 ## Long-Change Protocol

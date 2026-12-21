@@ -65,7 +65,7 @@ Passed:
 Not completed:
 - Python test using global `python` failed because `python` is not on PATH.
   Next agent should run:
-  `C:\Users\Pioter\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe tests/test_local_visual_pack_install.py`
+  `%USERPROFILE%\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe tests/test_local_visual_pack_install.py`
 
 ## Immediate Next Steps
 1. Run the bundled Python local install test above.
