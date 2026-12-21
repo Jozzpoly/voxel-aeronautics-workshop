@@ -99,7 +99,7 @@ Passed in this handoff pass:
 Important notes:
 
 - `npm.cmd run studio:test` fails if run with the default shell PATH because global `python` is not installed. It passes when launched with:
-  `PATH=C:\Users\Pioter\.cache\codex-runtimes\codex-primary-runtime\dependencies\python;%PATH%`
+  `PATH=%USERPROFILE%\.cache\codex-runtimes\codex-primary-runtime\dependencies\python;%PATH%`
 - `tests/test_game_architecture.py` currently reports `game_js_bytes: 119996`. The limit is effectively exhausted. Do not add bytes to `src/game.js`; keep future work in extracted modules.
 - A targeted `startup_smoke.js` run with `APP_SOURCES` exits cleanly after `STARTUP_OK`; this confirms the previous hanging-process symptom was addressed.
 - No Browser/WebGL smoke was completed in this handoff pass.
@@ -113,11 +113,11 @@ Important notes:
    - `node tests/test_visual_asset_loader.js`
    - `node tests/test_visual_asset_dev_controls.js`
    - `node tests/test_blockbench_import_studio_integration.js`
-   - `C:\Users\Pioter\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe tests/test_local_visual_pack_install.py`
+   - `%USERPROFILE%\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe tests/test_local_visual_pack_install.py`
 
 2. Re-run Studio test with Python in PATH:
    - PowerShell:
-     `$env:PATH = 'C:\Users\Pioter\.cache\codex-runtimes\codex-primary-runtime\dependencies\python;' + $env:PATH; npm.cmd run studio:test`
+     `$env:PATH = "$env:USERPROFILE\.cache\codex-runtimes\codex-primary-runtime\dependencies\python;" + $env:PATH; npm.cmd run studio:test`
 
 3. Run broader baseline before claiming done:
    - `node tests/test_visual_asset_registry.js`
